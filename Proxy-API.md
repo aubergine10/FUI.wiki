@@ -7,8 +7,8 @@ Is proxy `p` the same as proxy `q`?
 Syntax: `p == q`
 
 Returns:
-  * `true` - they are the same
-  * `false` - they are not the same
+  * `true` - `p` same as `q`
+  * `false` - `p` different to `q`
 
 ### FUI relationship
 
