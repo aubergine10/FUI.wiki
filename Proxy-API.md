@@ -8,11 +8,13 @@ Syntax: `p == q`
 
 Returns:
   * `true` - `p` same as `q`
-  * `false` - `p` different to `q`
+  * `false` - `p` not same as `q`
+
+> Note: If you want to check `value` equality, you'd do `p.value == q.value`
 
 ### FUI relationship
 
-Is proxy `p` in the same FUI (eg. window or dialog) as proxy `q`?
+Determine the FUI relationship of proxies `p` and `q`
 
 Syntax: `p ^ q`
 
@@ -29,10 +31,12 @@ Syntax: `p > q` or `p < q`
 Returns for `p > q`: (is `p` ancestor of `q`?)
   * `true`  - `p` is an ancestor of `q`
   * `false` - `p` is a descendent of `q`
+  * `nil` - `p` is not in the same FUI as `q`
 
-Returns for `p < q`: (is `p` descendent of `q`)
+Returns for `p < q`: (is `p` descendent of `q`?)
   * `true`  - `p` is a descendant of `q`
   * `false` - `p` is an ancestor of `q`
+  * `nil` - `p` is not in the same FUI as `q`
 
 ### Sibling relationship
 
