@@ -2,41 +2,47 @@ Proxies are the intermediate stage between a design and the actual rendered GUI.
 
 ### Equality
 
-Is proxy `p` the same as proxy `q`?
+Are proxies `p` and `q` identical?
 
 Syntax: `p == q`
 
 Returns:
-  * `true` - `p` same as `q`
-  * `false` - `p` not same as `q`
+  * `true` - same
+  * `false` - different
 
 > Note: If you want to check `value` equality, you'd do `p.value == q.value`
 
 ### FUI relationship
 
-Determine the FUI relationship of proxies `p` and `q`
+Are proxies `p` and `q` in the same FUI?
 
 Syntax: `p ^ q`
 
 Returns:
-  * `true` - they are in same FUI
-  * `false` -- they are not in same FUI
+  * `true` - same FUI
+  * `false` -- different FUI
 
 ### Hierarchy relationship
 
-Determine the hierarchical relationship of proxies `p` and `q`.
+What is the hierarchical relationship of proxies `p` and `q`?
 
 Syntax: `p > q` or `p < q`
 
 Returns for `p > q`: (is `p` ancestor of `q`?)
-  * `true`  - `p` is an ancestor of `q`
-  * `false` - `p` is a descendent of `q`
-  * `nil` - `p` is not in the same FUI as `q`
+  * `true`  - `p` is ancestor (`q` is descendent)
+  * `false` - see notes below
 
 Returns for `p < q`: (is `p` descendent of `q`?)
-  * `true`  - `p` is a descendant of `q`
-  * `false` - `p` is an ancestor of `q`
-  * `nil` - `p` is not in the same FUI as `q`
+  * `true`  - `p` is descendent (`q` is ancestor)
+  * `false` - see notes below
+
+> There are several reasons why the return value might be false:  
+>  
+> 1. `p` is not the ancestor/descendent (as applicable)
+> 2. `p` and `q` are not in same FUI
+> 3. `p` and `q` don't have direct hierarchical relationship  
+>  
+> In the third scenario, imagine two panels `p` and `q` with the same parent `x`; `p` and `q` are related only as siblings, not hierarchically.
 
 ### Sibling relationship
 
