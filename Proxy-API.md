@@ -36,13 +36,22 @@ Returns for `p < q`: (is `p` descendent of `q`?)
   * `true`  - `p` is descendent (`q` is ancestor)
   * `false` - see notes below
 
-> There are several reasons why the return value might be false:  
->  
-> 1. `p` is not the ancestor/descendent (as applicable)
-> 2. `p` and `q` are not in same FUI
-> 3. `p` and `q` don't have direct hierarchical relationship  
->  
-> In the third scenario, imagine two panels `p` and `q` with the same parent `x`; `p` and `q` are related only as siblings, not hierarchically.
+There are several reasons why the return value might be `false`:
+
+1. `p` is not the ancestor/descendent (as applicable)
+2. `p` and `q` are not in same FUI (use `p ^ q` to investigate)
+3. `p` and `q` don't have direct hierarchical relationship
+
+There are two common causes of the third scenario:
+
+```lua
+-- siblings        -- cousins
+x                  x
+  p                  a
+  q                    p
+                     b
+                       q
+```
 
 ### Sibling relationship
 
