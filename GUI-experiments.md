@@ -1,3 +1,5 @@
+[some useful info in factorio forums](https://forums.factorio.com/viewtopic.php?f=28&t=5997&p=46500&hilit=monolith#p46500)
+
 ## flow_style
 
 👍 padding: top, right, bottom, left  
