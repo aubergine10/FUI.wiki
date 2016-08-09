@@ -13,12 +13,9 @@
 
 ❌ background-color  
 ❌ border-color  
-❌ default  
-- background_color, font_color  
-❌ hover  
-- background_color, font_color  
-❌ selected  
-- background_color, font_color  
+❌ default - background_color, font_color  
+❌ hover - background_color, font_color  
+❌ selected - background_color, font_color  
 ❌ graphical-set  
 
 ## button_style
