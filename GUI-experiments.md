@@ -3,12 +3,14 @@
 👍 padding: top, right, bottom, left  
 👍 horizontal_spacing (children: horizontal margin - seems to halve margin between items)  
 👍 vertical_spacing (children: vertical margin)  
-👍 resize_row_to_width (width of flow = width of contents)  
-👍 max_on_row  
+👍 resize_row_to_width (width of flow = width of contents) - probably affects max_on_row and width, height, etc  
 
-❔ minimal_width  
+❔ max_on_row - doesn't seem to work?  
+❔ width  
+❔ height  
+❔ minimal_width - seems to affect children  
 ❔ minimal_height  
-❔ maximal_width  
+❔ maximal_width - seems to affect children  
 ❔ maximal_height  
 
 ❌ background-color  
